@@ -2,20 +2,20 @@
 
 A responsive multi-page educational website built using HTML, CSS, Bootstrap, and Mobirise.
 
- 🚀 Features
+  Features
 - Fully responsive layout
 - Multi-page navigation system
 - Dropdown menus
 - Image sliders and UI sections
 - Contact form
 
- 🛠️ Technologies Used
+  Technologies Used
 - HTML5
 - CSS3
 - Bootstrap
 - Mobirise
 
- 📂 Project Structure
+  Project Structure
 - index.html (main page)
 - assets/ (styles, scripts, images)
 
